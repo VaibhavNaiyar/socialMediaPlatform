@@ -1,0 +1,20 @@
+
+POST  http://localhost:9090/register HTTP/1.1
+connect-Type: application/json
+
+{
+    "username"
+    "password"
+    "email"
+    "name"
+}
+
+###
+
+POST  http://localhost:9090/login HTTP/1.1
+connect-Type: application/json
+
+{
+    "email":"vbv@gmail.com",
+    "password":"a"
+}
